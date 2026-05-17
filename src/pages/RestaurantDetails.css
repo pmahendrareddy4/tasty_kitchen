@@ -1,0 +1,111 @@
+.restaurant-details-main {
+  background-color: var(--bg-color);
+}
+
+.restaurant-banner {
+  background-color: var(--secondary-color);
+  color: white;
+  padding: 3rem 0;
+  margin-bottom: 3rem;
+}
+
+.banner-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .banner-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.banner-image {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+}
+
+.banner-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .banner-info {
+    text-align: left;
+    margin-top: 1rem;
+  }
+}
+
+.banner-name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.banner-cuisine {
+  font-size: 1.1rem;
+  color: #cbd5e1;
+}
+
+.banner-location {
+  font-size: 1rem;
+  color: #94a3b8;
+  margin-bottom: 1rem;
+}
+
+.banner-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+@media screen and (min-width: 768px) {
+  .banner-stats {
+    justify-content: flex-start;
+  }
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stat-value {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.banner-star {
+  color: var(--primary-color);
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 40px;
+  background-color: #475569;
+}
+
+.food-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}

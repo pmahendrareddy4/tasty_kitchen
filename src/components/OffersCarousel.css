@@ -1,0 +1,40 @@
+.carousel-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.offer-item {
+  outline: none;
+}
+
+.offer-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+@media screen and (min-width: 768px) {
+  .offer-image {
+    height: 300px;
+  }
+}
+
+.carousel-loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.slick-dots li button:before {
+  color: var(--text-light);
+}
+
+.slick-dots li.slick-active button:before {
+  color: var(--primary-color);
+}
